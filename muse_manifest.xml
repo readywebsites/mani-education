@@ -1,0 +1,152 @@
+<manifest alg="2" build="2015.0.2.310" opt="false" iceEnabled="true" iceMarkupVersion="2" exportTarget="other" domain="www.com" resolutions="1x" timestamp="1440701038375">
+  <folder name="css">
+    <file name="site_global.css" crc="206135255"/>
+    <file name="master_a-master.css" crc="4141129785" ref="sample-news-page:index:news:course:about:our-teacher:faq:sample-courses-page:contact"/>
+    <file name="sample-news-page.css" crc="3932156831" ref="sample-news-page"/>
+    <file name="iefonts_sample-news-page.css" crc="4161158358" ref="sample-news-page"/>
+    <file name="index.css" crc="4294504278" ref="index"/>
+    <file name="iefonts_index.css" crc="3980149290" ref="index"/>
+    <file name="news.css" crc="4291619746" ref="news"/>
+    <file name="iefonts_news.css" crc="464464484" ref="news"/>
+    <file name="course.css" crc="4213350554" ref="course"/>
+    <file name="iefonts_course.css" crc="4294805808" ref="course"/>
+    <file name="about.css" crc="3867009723" ref="about"/>
+    <file name="iefonts_about.css" crc="4138380243" ref="about"/>
+    <file name="our-teacher.css" crc="280232405" ref="our-teacher"/>
+    <file name="iefonts_our-teacher.css" crc="500408313" ref="our-teacher"/>
+    <file name="faq.css" crc="83526792" ref="faq"/>
+    <file name="iefonts_faq.css" crc="4170029694" ref="faq"/>
+    <file name="sample-courses-page.css" crc="237450545" ref="sample-courses-page"/>
+    <file name="iefonts_sample-courses-page.css" crc="369165713" ref="sample-courses-page"/>
+    <file name="contact.css" crc="8819136" ref="contact"/>
+    <file name="iefonts_contact.css" crc="32594412" ref="contact"/>
+  </folder>
+  <folder name="scripts">
+    <file name="jquery-1.8.3.min.js" crc="196614522" ref="phone>index:phone>about:phone>course:phone>faq:phone>our-teacher:phone>news:phone>contact:phone>sample-news-page:phone>sample-course-page:tablet>index:tablet>about:tablet>course:tablet>faq:tablet>our-teacher:tablet>news:tablet>contact:tablet>sample-news-page:tablet>sample-course-page:index:about:course:faq:our-teacher:news:contact:sample-news-page:sample-courses-page"/>
+    <file name="museutils.js" crc="275725342" ref="phone>index:phone>about:phone>course:phone>faq:phone>our-teacher:phone>news:phone>contact:phone>sample-news-page:phone>sample-course-page:tablet>index:tablet>about:tablet>course:tablet>faq:tablet>our-teacher:tablet>news:tablet>contact:tablet>sample-news-page:tablet>sample-course-page:index:about:course:faq:our-teacher:news:contact:sample-news-page:sample-courses-page"/>
+    <file name="pie.js" crc="3827607177" ref="phone>index:phone>about:phone>course:phone>faq:phone>our-teacher:phone>news:phone>contact:phone>sample-news-page:phone>sample-course-page:tablet>index:tablet>about:tablet>course:tablet>faq:tablet>our-teacher:tablet>news:tablet>contact:tablet>sample-news-page:tablet>sample-course-page:index:about:course:faq:our-teacher:news:contact:sample-news-page:sample-courses-page"/>
+    <file name="jquery.musemenu.js" crc="4042164668" ref="phone>index:phone>about:phone>course:phone>faq:phone>our-teacher:phone>news:phone>contact:phone>sample-news-page:phone>sample-course-page:tablet>index:tablet>about:tablet>course:tablet>faq:tablet>our-teacher:tablet>news:tablet>contact:tablet>sample-news-page:tablet>sample-course-page:index:about:course:faq:our-teacher:news:contact:sample-news-page:sample-courses-page"/>
+    <file name="webpro.js" crc="3883484123" ref="phone>index:phone>about:phone>course:phone>faq:phone>our-teacher:phone>news:phone>contact:phone>sample-news-page:phone>sample-course-page:tablet>index:tablet>faq:tablet>contact:index:about:faq:contact"/>
+    <file name="musewpslideshow.js" crc="360574455" ref="phone>index:phone>about:phone>course:phone>faq:phone>our-teacher:phone>news:phone>contact:phone>sample-news-page:phone>sample-course-page:tablet>index:index:about:faq"/>
+    <file name="jquery.museoverlay.js" crc="342093292" ref="phone>index:phone>about:phone>course:phone>faq:phone>our-teacher:phone>news:phone>contact:phone>sample-news-page:phone>sample-course-page:tablet>index:index:about:faq"/>
+    <file name="touchswipe.js" crc="4218319045" ref="phone>index:phone>about:phone>course:phone>faq:phone>our-teacher:phone>news:phone>contact:phone>sample-news-page:phone>sample-course-page:tablet>index:index:about:faq"/>
+    <file name="jquery.watch.js" crc="3999102769" ref="phone>index:phone>about:phone>course:phone>faq:phone>our-teacher:phone>news:phone>contact:phone>sample-news-page:phone>sample-course-page:tablet>index:tablet>about:tablet>course:tablet>faq:tablet>our-teacher:tablet>news:tablet>contact:tablet>sample-news-page:tablet>sample-course-page:index:about:course:faq:our-teacher:news:contact:sample-news-page:sample-courses-page"/>
+    <file name="jquery.musepolyfill.bgsize.js" crc="185257658" ref="phone>index:phone>about:phone>course:phone>faq:phone>our-teacher:phone>news:phone>contact:phone>sample-news-page:phone>sample-course-page:tablet>index:tablet>about:tablet>course:tablet>faq:tablet>our-teacher:tablet>news:tablet>contact:tablet>sample-news-page:tablet>sample-course-page:index:about:course:faq:our-teacher:news:contact:sample-news-page:sample-courses-page"/>
+    <file name="html5shiv.js" crc="4241844378" ref="phone>index:phone>about:phone>course:phone>faq:phone>our-teacher:phone>news:phone>contact:phone>sample-news-page:phone>sample-course-page:tablet>index:tablet>about:tablet>course:tablet>faq:tablet>our-teacher:tablet>news:tablet>contact:tablet>sample-news-page:tablet>sample-course-page:index:about:course:faq:our-teacher:news:contact:sample-news-page:sample-courses-page"/>
+    <file name="musewpdisclosure.js" crc="404074387" ref="phone>faq:tablet>faq:faq"/>
+    <file name="form_check.php" crc="3932029206" ref="phone>contact:tablet>contact:contact"/>
+    <file name="form_throttle.php" crc="314685628" ref="phone>contact:tablet>contact:contact"/>
+    <file name="form_process.php" crc="401030677" ref="phone>contact:tablet>contact:contact"/>
+    <file name="form-u22031.php" crc="215321939" ref="phone>contact"/>
+    <file name="museredirect.js" crc="3899419633" ref="tablet>index:tablet>about:tablet>course:tablet>faq:tablet>our-teacher:tablet>news:tablet>contact:tablet>sample-news-page:tablet>sample-course-page:index:about:course:faq:our-teacher:news:contact:sample-news-page"/>
+    <file name="jquery.scrolleffects.js" crc="206645848" ref="tablet>index:tablet>about:tablet>course:tablet>faq:tablet>our-teacher:tablet>news:tablet>contact:tablet>sample-news-page:tablet>sample-course-page"/>
+    <file name="form-u21078.php" crc="311256929" ref="tablet>contact"/>
+    <file name="form-u19457.php" crc="133052680" ref="contact"/>
+  </folder>
+  <folder name="images">
+    <file name="education logo.png" crc="3989186667" seo="true" ref="phone>index:phone>about:phone>course:phone>faq:phone>our-teacher:phone>news:phone>contact:phone>sample-news-page:phone>sample-course-page:tablet>index:tablet>about:tablet>course:tablet>faq:tablet>our-teacher:tablet>news:tablet>contact:tablet>sample-news-page:tablet>sample-course-page:index:about:course:faq:our-teacher:news:contact:sample-news-page:sample-courses-page"/>
+    <file name="menu 2.png" crc="3846094579" ref="phone>index"/>
+    <file name="close 2.png" crc="3913603134" ref="phone>index"/>
+    <file name="1920 x 890.jpg" crc="383619323" seo="true" ref="phone>index:tablet>index:index"/>
+    <file name="blank.gif" crc="4208392903" ref="phone>index:tablet>index:index:faq"/>
+    <file name="loading.gif" crc="3815509949" ref="phone>index:tablet>index:index:faq"/>
+    <file name="400 x 400-u23907-fr.jpg" crc="95516680" ref="phone>index:phone>sample-news-page:tablet>index:tablet>sample-news-page:index:sample-news-page"/>
+    <file name="400 x 400-u23921-fr.jpg" crc="3815085075" ref="phone>index:phone>course:phone>our-teacher:phone>news:phone>sample-course-page:tablet>index:tablet>course:tablet>our-teacher:tablet>news:tablet>sample-course-page:index:course:our-teacher:news:sample-courses-page"/>
+    <file name="400 x 400-u23921-r-fr.png" crc="3984979839" ref="phone>index:phone>course:phone>our-teacher:phone>news:phone>sample-course-page:tablet>index:tablet>course:tablet>our-teacher:tablet>news:tablet>sample-course-page:index:course:our-teacher:news:sample-courses-page"/>
+    <file name="1920 x 700-u21562-fr.png" crc="3870788603" ref="phone>index:phone>course:tablet>index:tablet>course:index:about:course"/>
+    <file name="400 x 400-u23935-fr.jpg" crc="197663580" ref="phone>index:tablet>index:index:about"/>
+    <file name="1920 x 620.jpg" crc="3870481982" ref="phone>about:phone>course:phone>faq:phone>our-teacher:phone>news:phone>contact:tablet>about:tablet>course:tablet>faq:tablet>our-teacher:tablet>news:tablet>contact:about:course:faq:our-teacher:news:contact"/>
+    <file name="01.png" crc="4251404199" ref="phone>faq:tablet>faq:faq"/>
+    <file name="04.png" crc="4003677791" ref="phone>faq:tablet>faq:faq"/>
+    <file name="u22043-17.png" crc="4068065239" ref="phone>contact"/>
+    <file name="u22043-17-r.png" crc="4151530872" ref="phone>contact"/>
+    <file name="u22043-17-m.png" crc="4151530872" ref="phone>contact"/>
+    <file name="u22043-17-fs.png" crc="4068065239" ref="phone>contact"/>
+    <file name="800 x 500-u24039-fr.jpg" crc="481535284" ref="phone>sample-news-page"/>
+    <file name="1920 x 620-u24060-fr.png" crc="4080702343" ref="phone>sample-course-page:tablet>sample-course-page:sample-courses-page"/>
+    <file name="u21097-17.png" crc="4068065239" ref="tablet>contact"/>
+    <file name="u21097-17-r.png" crc="4151530872" ref="tablet>contact"/>
+    <file name="u21097-17-m.png" crc="4151530872" ref="tablet>contact"/>
+    <file name="u21097-17-fs.png" crc="4068065239" ref="tablet>contact"/>
+    <file name="800 x 500.jpg" crc="4101006270" ref="tablet>sample-news-page:sample-news-page"/>
+    <file name="335 x 428-u18051-fr.png" crc="231616383" ref="about:course"/>
+    <file name="400 x 400.jpg" crc="231276763" seo="true" ref="faq"/>
+    <file name="u19459-17.png" crc="4068065239" ref="contact"/>
+    <file name="u19459-17-r.png" crc="4151530872" ref="contact"/>
+    <file name="u19459-17-m.png" crc="4151530872" ref="contact"/>
+    <file name="u19459-17-fs.png" crc="4068065239" ref="contact"/>
+  </folder>
+  <folder name="tablet">
+    <folder name="css">
+      <file name="master_a-master.css" crc="327184590" ref="tablet>about:tablet>sample-course-page:tablet>sample-news-page:tablet>index:tablet>contact:tablet>news:tablet>our-teacher:tablet>faq:tablet>course"/>
+      <file name="about.css" crc="153405782" ref="tablet>about"/>
+      <file name="iefonts_about.css" crc="158367482" ref="tablet>about"/>
+      <file name="sample-course-page.css" crc="4003483732" ref="tablet>sample-course-page"/>
+      <file name="iefonts_sample-course-page.css" crc="509826093" ref="tablet>sample-course-page"/>
+      <file name="sample-news-page.css" crc="199804290" ref="tablet>sample-news-page"/>
+      <file name="iefonts_sample-news-page.css" crc="438344729" ref="tablet>sample-news-page"/>
+      <file name="index.css" crc="513989457" ref="tablet>index"/>
+      <file name="iefonts_index.css" crc="471095692" ref="tablet>index"/>
+      <file name="contact.css" crc="3884086676" ref="tablet>contact"/>
+      <file name="iefonts_contact.css" crc="4250868041" ref="tablet>contact"/>
+      <file name="news.css" crc="424832150" ref="tablet>news"/>
+      <file name="iefonts_news.css" crc="3762325824" ref="tablet>news"/>
+      <file name="our-teacher.css" crc="314544753" ref="tablet>our-teacher"/>
+      <file name="iefonts_our-teacher.css" crc="3820632713" ref="tablet>our-teacher"/>
+      <file name="faq.css" crc="289477511" ref="tablet>faq"/>
+      <file name="iefonts_faq.css" crc="421280754" ref="tablet>faq"/>
+      <file name="course.css" crc="4048868808" ref="tablet>course"/>
+      <file name="iefonts_course.css" crc="179428752" ref="tablet>course"/>
+    </folder>
+    <file name="index.html" crc="530445735" seo="true" mt="1440701024806" redirect="true"/>
+    <file name="about.html" crc="321802710" seo="true" mt="1440700126719" redirect="true"/>
+    <file name="course.html" crc="326625787" seo="true" mt="1440701024800" redirect="true"/>
+    <file name="faq.html" crc="3850262693" seo="true" mt="1440700182303" redirect="true"/>
+    <file name="our-teacher.html" crc="76557" seo="true" mt="1440701024797" redirect="true"/>
+    <file name="news.html" crc="4289222118" seo="true" mt="1440701024801" redirect="true"/>
+    <file name="contact.html" crc="3823049546" seo="true" mt="1440700269470" redirect="true"/>
+    <file name="sample-news-page.html" crc="4167678428" seo="true" mt="1440701024719" redirect="true"/>
+    <file name="sample-course-page.html" crc="3763831689" seo="true" mt="1440701024767" redirect="true"/>
+  </folder>
+  <folder name="phone">
+    <folder name="css">
+      <file name="master_a-master.css" crc="364336319" ref="phone>sample-news-page:phone>faq:phone>index:phone>contact:phone>sample-course-page:phone>news:phone>course:phone>our-teacher:phone>about"/>
+      <file name="sample-news-page.css" crc="371031114" ref="phone>sample-news-page"/>
+      <file name="iefonts_sample-news-page.css" crc="224990963" ref="phone>sample-news-page"/>
+      <file name="faq.css" crc="322993947" ref="phone>faq"/>
+      <file name="iefonts_faq.css" crc="499626924" ref="phone>faq"/>
+      <file name="index.css" crc="4102429108" ref="phone>index"/>
+      <file name="iefonts_index.css" crc="430813004" ref="phone>index"/>
+      <file name="contact.css" crc="281721218" ref="phone>contact"/>
+      <file name="iefonts_contact.css" crc="3890308404" ref="phone>contact"/>
+      <file name="sample-course-page.css" crc="208182277" ref="phone>sample-course-page"/>
+      <file name="iefonts_sample-course-page.css" crc="142413831" ref="phone>sample-course-page"/>
+      <file name="news.css" crc="4270963981" ref="phone>news"/>
+      <file name="iefonts_news.css" crc="195623263" ref="phone>news"/>
+      <file name="course.css" crc="227648551" ref="phone>course"/>
+      <file name="iefonts_course.css" crc="377285581" ref="phone>course"/>
+      <file name="our-teacher.css" crc="416751931" ref="phone>our-teacher"/>
+      <file name="iefonts_our-teacher.css" crc="491495766" ref="phone>our-teacher"/>
+      <file name="about.css" crc="172413435" ref="phone>about"/>
+      <file name="iefonts_about.css" crc="41120696" ref="phone>about"/>
+    </folder>
+    <file name="index.html" crc="4104475626" seo="true" mt="1440701024791" redirect="true"/>
+    <file name="about.html" crc="3887599606" seo="true" mt="1440700583402" redirect="true"/>
+    <file name="course.html" crc="3801161989" seo="true" mt="1440701024795" redirect="true"/>
+    <file name="faq.html" crc="332355913" seo="true" mt="1440700634136" redirect="true"/>
+    <file name="our-teacher.html" crc="4272778656" seo="true" mt="1440701024754" redirect="true"/>
+    <file name="news.html" crc="4064292568" seo="true" mt="1440701024805" redirect="true"/>
+    <file name="contact.html" crc="156993944" seo="true" mt="1440700698752" redirect="true"/>
+    <file name="sample-news-page.html" crc="277137956" seo="true" mt="1440701024751" redirect="true"/>
+    <file name="sample-course-page.html" crc="4208151201" seo="true" mt="1440701024745" redirect="true"/>
+  </folder>
+  <file name="index.html" crc="4033335462" seo="true" mt="1440701024810" redirect="true"/>
+  <file name="about.html" crc="492366826" seo="true" mt="1440701024774" redirect="true"/>
+  <file name="course.html" crc="3817880950" seo="true" mt="1440701024809" redirect="true"/>
+  <file name="faq.html" crc="3875519365" seo="true" mt="1440699900430" redirect="true"/>
+  <file name="our-teacher.html" crc="273730012" seo="true" mt="1440701024792" redirect="true"/>
+  <file name="news.html" crc="4199285024" seo="true" mt="1440701024802" redirect="true"/>
+  <file name="contact.html" crc="20135756" seo="true" mt="1440699980135" redirect="true"/>
+  <file name="sample-news-page.html" crc="219076481" seo="true" mt="1440701024808" redirect="true"/>
+  <file name="sample-courses-page.html" crc="3982604815" seo="true" mt="1440701024775" redirect="true"/>
+</manifest>
